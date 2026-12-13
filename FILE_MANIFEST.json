@@ -2,14 +2,14 @@
   "pack": "THE LAST FLOOR Horror Development Pack V2",
   "version": "2.0.0",
   "repository": "thatfatchicken221-maker/the-last-floor-horror-pack",
-  "note": "This manifest inventories the GitHub repository copy. The complete ZIP contains three additional generated concept-board crops not committed here.",
+  "note": "Repository manifest. The downloadable V2 ZIP contains five additional generated concept PNG images that are not committed to this text-focused repository.",
   "counts": {
-    "repository_files": 49,
+    "repository_files": 47,
     "specialist_skills": 18,
     "templates": 10,
     "workflows": 5,
     "examples": 2,
-    "committed_visual_concept_boards": 2
+    "committed_concept_images": 0
   },
   "files": [
     "AGENTS.md",
@@ -25,8 +25,6 @@
     "references/QUALITY_GATES.md",
     "references/REFERENCE_INDEX.md",
     "references/REFERENCE_WORKFLOW.md",
-    "references/visual-concepts/CONCEPT_BOARD_A.png",
-    "references/visual-concepts/CONCEPT_BOARD_B.png",
     "references/visual-concepts/README.md",
     "skills/anomaly-design/SKILL.md",
     "skills/atmosphere-and-lighting/SKILL.md",
