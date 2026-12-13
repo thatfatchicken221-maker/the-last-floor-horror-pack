@@ -1,7 +1,5 @@
 # THE LAST FLOOR — Horror Development Pack V2
 
-![THE LAST FLOOR V2 concept board](references/visual-concepts/CONCEPT_BOARD_A.png)
-
 A reference-led design, art-direction, and Roblox production toolkit for **THE LAST FLOOR**.
 
 > **Core objective:** build a memorable 30-floor Roblox horror exploration/survival experience with its own identity. Never substitute darkness, clutter, random props, or generic monster silhouettes for deliberate design.
@@ -10,8 +8,8 @@ A reference-led design, art-direction, and Roblox production toolkit for **THE L
 
 - **18 specialist skills** covering creative direction, environments, floor design, anomalies, entities, pacing, lighting, VFX, audio, narrative, Roblox engineering, multiplayer, procedural variation, UI/accessibility, QA, and production control.
 - **10 reusable templates** for floors, encounters, entities, anomalies, assets, reference briefs, audio, systems, playtests, and change logs.
-- **2 generated visual concept boards** supplied as mood/style direction, plus selected image crops for focused visual discussion.
-- A project Game Bible, reference index, production pipeline, review gates, and Fable kickoff brief.
+- **5 end-to-end workflows** for project audit, reference-to-asset production, a one-floor vertical slice, controlled procedural variation, and release review.
+- A project Game Bible, reference index, quality gates, Fable kickoff brief, examples, and manifest.
 - Explicit separation of confirmed project facts from unapproved proposals.
 
 ## Confirmed project direction
@@ -32,38 +30,33 @@ Specific lore, floor order, entity names, endings, player count, and secret-floo
 ## Repository map
 
 ```text
-the-last-floor-horror-pack-v2/
+.
 ├── AGENTS.md
 ├── START_WITH_FABLE.md
 ├── README.md
 ├── CHANGELOG.md
 ├── pack.json
-├── references/
-│   ├── GAME_BIBLE.md
-│   ├── ART_DIRECTION.md
-│   ├── QUALITY_GATES.md
-│   ├── REFERENCE_WORKFLOW.md
-│   ├── REFERENCE_INDEX.md
-│   └── visual-concepts/
+├── examples/                # illustrative examples, not canon
+├── references/              # Game Bible, art direction, quality gates, workflows
 ├── skills/                  # 18 specialist SKILL.md files
 ├── templates/               # 10 production templates
-├── workflows/               # end-to-end production procedures
-└── examples/                # illustrative examples, not canon
+└── workflows/               # 5 end-to-end production procedures
 ```
 
 ## Install / use with Fable
 
-1. Extract the ZIP and upload the **contents** to a new GitHub repository, or add the folder to your existing project repository.
-2. Give Fable access to the repository using the connection method supported by your workspace.
-3. Open `START_WITH_FABLE.md` and use its first prompt.
-4. Ask Fable to read `AGENTS.md` first. It should then read the Game Bible and relevant skills before touching the Roblox project.
-5. Build and validate one vertical slice before expanding content.
+1. Connect this GitHub repository to the workspace or agent that will work on the Roblox project.
+2. Open `START_WITH_FABLE.md` and use its first prompt.
+3. Ask Fable to read `AGENTS.md` first. It should then read the Game Bible and relevant skills before touching the Roblox project.
+4. Build and validate one vertical slice before expanding content.
 
 The skills are plain Markdown and portable. If Fable uses a dedicated skills directory, copy each skill folder there without changing its contents.
 
-## Visual reference library — honest scope
+## Visual concept images
 
-The images included here are **AI-generated concept boards made for this pack**, not photographs, not production assets, and not precise architectural references. They communicate an initial mood direction (premium hotel-like spaces, controlled warm/cold contrast, reflective floors, strong focal composition, and restrained unease). **Important:** the generated poster artwork contains decorative/incorrect promotional copy (including claims about 100+ images and prebuilt systems). Ignore those embedded claims; the actual contents are the files listed in this README and repository. Use the images to start discussion, then gather real-world architectural/material references for actual modelling. Do not pretend the image pack contains 100+ external reference photographs.
+The generated concept-board PNGs are included in the separate V2 ZIP download, but are **not committed in this GitHub text pack**. The repository contains `references/REFERENCE_INDEX.md` and `references/visual-concepts/README.md`, which explain how to use them and their limitations. After extracting the ZIP, copy the `references/visual-concepts/*.png` files into the matching repository folder to include them here.
+
+The images are AI-generated mood concepts, not photographs, production assets, construction drawings, or precise modelling references. Ignore promotional text embedded in the poster artwork; it may contain incorrect placeholder claims. For actual modelling, gather credible real-world architectural and material references and record sources and usage notes.
 
 ## What this pack is — and is not
 
