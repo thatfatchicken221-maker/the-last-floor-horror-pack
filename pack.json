@@ -5,6 +5,6 @@
   "entrypoint": "START_WITH_FABLE.md",
   "skills": ["last-floor-director", "visual-development", "environment-architecture", "horror-level-design", "reference-first-asset-production", "anomaly-design", "entity-design", "encounter-pacing", "atmosphere-and-lighting", "visual-effects", "horror-audio-design", "environmental-storytelling", "roblox-engineering", "procedural-content-design", "multiplayer-and-networking", "ui-ux-and-accessibility", "quality-assurance-and-performance", "production-management"],
   "templates": ["FLOOR_BRIEF", "VISUAL_REFERENCE_BRIEF", "ASSET_SPEC", "ENTITY_SPEC", "ANOMALY_SPEC", "ENCOUNTER_SPEC", "AUDIO_CUE_SPEC", "SYSTEM_SPEC", "PLAYTEST_REPORT", "CHANGELOG_ENTRY"],
-  "visual_reference_scope": "Two generated master concept boards are committed in references/visual-concepts; three additional crops are included only in the downloadable ZIP. None are real-world reference photographs or production assets.",
+  "visual_reference_scope": "Five generated concept images are included in the downloadable ZIP only. They are mood concepts, not real-world reference photographs or production assets.",
   "code_scope": "Instruction pack and design templates. Generated Roblox code requires project-specific review and Studio testing."
 }
