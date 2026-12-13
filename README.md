@@ -54,7 +54,7 @@ The skills are plain Markdown and portable. If Fable uses a dedicated skills dir
 
 ## Visual concept images
 
-The generated concept-board PNGs are included in the separate V2 ZIP download, but are **not committed in this GitHub text pack**. The repository contains `references/REFERENCE_INDEX.md` and `references/visual-concepts/README.md`, which explain how to use them and their limitations. After extracting the ZIP, copy the `references/visual-concepts/*.png` files into the matching repository folder to include them here.
+Two generated master concept-board PNGs (`CONCEPT_BOARD_A.png` and `CONCEPT_BOARD_B.png`) are committed under `references/visual-concepts/`. The full V2 ZIP also contains three focused crop variants that are not committed here. The reference index and folder README explain their scope and limitations.
 
 The images are AI-generated mood concepts, not photographs, production assets, construction drawings, or precise modelling references. Ignore promotional text embedded in the poster artwork; it may contain incorrect placeholder claims. For actual modelling, gather credible real-world architectural and material references and record sources and usage notes.
 
