@@ -1,11 +1,11 @@
 # Visual Reference Index
 
-This index records the generated image files and explains the appropriate scope for each.
+This index records the visual files distributed with the V2 pack and their intended use.
 
 | File | Availability | Type | Useful for | Not suitable for |
 |---|---|---|---|---|
-| `visual-concepts/CONCEPT_BOARD_A.png` | In this repository | AI-generated concept board | Overall mood, premium lobby impression, warm/cool contrast, focal composition | Exact dimensions, construction details, production textures, asset tracing |
-| `visual-concepts/CONCEPT_BOARD_B.png` | In this repository | AI-generated concept board | Floor variety discussion, lighting contrast, broad entity/anomaly tone | Verified material or structural reference |
+| `visual-concepts/CONCEPT_BOARD_A.png` | Full ZIP only | AI-generated concept board | Overall mood, premium lobby impression, warm/cool contrast, focal composition | Exact dimensions, construction details, production textures, asset tracing |
+| `visual-concepts/CONCEPT_BOARD_B.png` | Full ZIP only | AI-generated concept board | Floor variety discussion, lighting contrast, broad entity/anomaly tone | Verified material or structural reference |
 | `visual-concepts/LOBBY_MOOD_CROP_A.png` | Full ZIP only | Crop from board A | Lobby composition and focal-light discussion | Blueprint or real-world reference |
 | `visual-concepts/LOBBY_MOOD_CROP_B.png` | Full ZIP only | Crop from board B | Elevator/lobby mood and reflective-floor cue | Blueprint or exact prop model reference |
 | `visual-concepts/ENVIRONMENT_STRIP_B.png` | Full ZIP only | Crop from board B | Comparing broad environment moods | Individual detailed asset reference |
