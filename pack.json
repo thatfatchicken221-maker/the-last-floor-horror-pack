@@ -1,0 +1,10 @@
+{
+  "name": "the-last-floor-horror-pack-v2",
+  "version": "2.0.0",
+  "purpose": "Reference-led creative direction, horror design, and Roblox production framework for THE LAST FLOOR",
+  "entrypoint": "START_WITH_FABLE.md",
+  "skills": ["last-floor-director", "visual-development", "environment-architecture", "horror-level-design", "reference-first-asset-production", "anomaly-design", "entity-design", "encounter-pacing", "atmosphere-and-lighting", "visual-effects", "horror-audio-design", "environmental-storytelling", "roblox-engineering", "procedural-content-design", "multiplayer-and-networking", "ui-ux-and-accessibility", "quality-assurance-and-performance", "production-management"],
+  "templates": ["FLOOR_BRIEF", "VISUAL_REFERENCE_BRIEF", "ASSET_SPEC", "ENTITY_SPEC", "ANOMALY_SPEC", "ENCOUNTER_SPEC", "AUDIO_CUE_SPEC", "SYSTEM_SPEC", "PLAYTEST_REPORT", "CHANGELOG_ENTRY"],
+  "visual_reference_scope": "Generated concept boards are included in the downloadable ZIP for mood direction only; they are not external photographs or production assets.",
+  "code_scope": "Instruction pack and design templates. Generated Roblox code requires project-specific review and Studio testing."
+}
